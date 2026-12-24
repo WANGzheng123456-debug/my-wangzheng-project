@@ -1,0 +1,6 @@
+.git
+.git-new/
+git-config-custom.txt
+.gitconfig
+temp-base64.txt
+push-json.json
